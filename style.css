@@ -1,0 +1,532 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul,
+ol {
+    list-style-type: none;
+}
+
+button {
+    border: none;
+    background: none;
+}
+
+body {
+    background-color: #ddd;
+}
+
+.wrapper {
+    margin: 0 auto;
+    min-width: 1280px;
+    width: 100%;
+    min-height: 100dvh;
+    background-color: #fff;
+}
+
+header {
+    width: 100%;
+    padding: 20px 55px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #fff;
+    z-index: 1000;
+}
+
+.header-logo > img {
+    width: 137px;
+}
+
+.header-logo {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 5%;
+    color: #252a34;
+    text-transform: uppercase;
+    font-family: "Rajdhani", sans-serif;
+}
+
+.header-logo > span {
+    color: #FF2E63;
+}
+
+.header-nav > ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.header-nav > ul a {
+    font-size: 14px;
+    line-height: 14px;
+    font-weight: 600;
+    color: #252a34;
+    text-transform: capitalize;
+    font-family: "Open Sans", sans-serif;
+    transition: all 0.3s ease;
+}
+
+.header-nav > ul a:hover {
+    color: #ff2e63;
+}
+
+.header-btns {
+    display: flex;
+    gap: 10px;
+}
+
+.header-btns > button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    line-height: 16px;
+    font-weight: 600;
+    font-family: "Open Sans", sans-serif;
+    color: #ffffff;
+    background-color: #FF2E63;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.header-btns > button:first-child {
+    color: #ff2e63;
+    background-color: #fff;
+}
+
+.header-btns > button:hover {
+    color: #ff2e63;
+    background-color: #fff;
+}
+
+/* hero start */
+
+.hero {
+    padding: 0 0 0 55px;
+    width: 100%;
+    min-height: 100dvh;
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    align-items: center;
+}
+
+.hero-info {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.hero-title {
+    font-size: 50px;
+    line-height: 60px;
+    font-weight: bold;
+    font-family: "Rajdhani", sans-serif;
+    color: #343434;
+}
+
+.hero-title > span {
+    color: #FF2E63;
+}
+
+.hero-info > button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: #346cd9;
+    font-size: 16px;
+    line-height: 16px;
+    font-weight: 600;
+    font-family: "Open sans", sans-serif;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.hero-info > button:hover {
+    background-color: #1f50b4;
+}
+
+.hero-info > button:active {
+    background-color: #346cd9;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(./img/square.png);
+    background-repeat: no-repeat;
+    background-position-x: 70%;
+    background-position-y: center;
+    overflow: hidden;
+}
+
+.hero-img > img {
+    width: 100%;
+}
+
+/* competition start */
+
+.competition {
+    width: 100%;
+    padding: 50px 55px;
+}
+
+.competition-title {
+    font-size: 36px;
+    line-height: 36px;
+    font-weight: 700;
+    font-family: "Rajdhani", sans-serif;
+    color: #343434;
+}
+
+.competition-container {
+    margin-top: 40px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.car {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 4px #e5e5e5;
+    overflow: hidden;
+    position: relative;
+}
+
+.car-img {
+    width: 100%;
+    aspect-ratio: 8 / 5;
+    overflow: hidden;
+}
+
+.car-img > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.car:hover > .car-img > img {
+    transform: scale(1.1);
+}
+
+.car-info {
+    width: 100%;
+    padding: 20px;
+}
+
+.car-name {
+    font-size: 20px;
+    line-height: 20px;
+    font-weight: 700;
+    font-family: "Rajdhani", sans-serif;
+    color: #252a34;
+}
+
+.car-price {
+    margin-top: 5px;
+    font-size: 30px;
+    line-height: 30px;
+    font-weight: 700;
+    font-family: "Rajdhani", sans-serif;
+    color: #FF2E63;
+}
+
+.car-price > del {
+    font-size: 20px;
+    line-height: 20px;
+    font-weight: 500;
+    font-family: "Rajdhani", sans-serif;
+    color: #999999;   
+}
+
+.car-ticket {
+    margin-top: 15px;
+    font-size: 14px;
+    line-height: 14px;
+    font-weight: 400;
+    font-family: "Open sans", sans-serif;
+    color: #343434;
+}
+
+.car-link {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px 0 10px 0;
+    background-color: #346cd9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.car-link:hover {
+    border-color: #1f50b4;
+}
+
+/* howworks start */
+
+.howWorks {
+    width: 100%;
+    padding: 100px 55px;
+}
+
+.howWorks-title {
+    font-size: 36px;
+    line-height: 36px;
+    font-weight: 700;
+    font-family: "Rajdhani", sans-serif;
+    color: #343434;
+    text-align: center;
+}
+
+.howWorks-container {
+    margin-top: 60px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* .howWorks-container > div {
+    background-color: bisque;
+} */
+
+.howWorks-icon {
+    padding-top: 10px;
+}
+
+.howWorks-content {
+    display: flex;
+    flex-direction: column;
+    min-width: 250px;
+    width: 100%;
+    align-items: center;
+    gap: 30px;
+}
+
+.howWorks-content p {
+    text-align: center;
+    font-size: 16px;
+    line-height: 16px;
+    font-weight: 400;
+    font-family: "Open sans", sans-serif;
+    color: #343434;
+}
+
+.howWorks-content > img {
+    width: 64px;
+    height: 64px;
+}
+
+.howWorks-icon > img {
+    width: 32px;
+    height: 20px;
+}
+
+/* testimonal start */
+
+.testimonal {
+    width: 100%;
+    /* overflow: hidden; */
+}
+
+.testimonal-wrapper {
+    width: 100%;
+    display: flex;
+    /* overflow-x: scroll; */
+}
+
+.testimonal-content {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.testimonal-info {
+    width: 100%;
+    padding: 78px 120px;
+    background-color: rgb(52, 108, 217, 0.12);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.testimonal-info > p {
+    text-align: center;
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 600;
+    font-family: "Open sans", sans-serif;
+    color: #343434;
+}
+
+.testimonal-info > h4 {
+    margin-top: 30px;
+    font-size: 16px;
+    line-height: 30px;
+    font-weight: 400px;
+    font-family: "Open sans", sans-serif;
+    color: #343434;
+    text-align: center;
+}
+
+.testimonal-info > ul {
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.testimonal-info > ul > li {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: rgba(255, 46, 99, 0.33);
+}
+
+.testimonal-content.active .testimonal-info > ul > li:first-child {
+    background-color: #FF2E63
+}
+
+.testimonal-img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+}
+
+.testimonal-img > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Winners start */
+
+.winners {
+    padding: 100px 55px;
+}
+
+.winners-container {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.winner {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px 0 rgba(0, 0, 0, 0.15);
+}
+
+.winners-img {
+   width: 100%;
+   aspect-ratio: 4 / 3;
+   overflow: hidden;
+    border:  10px 10px 0 0;
+}
+
+.winners-img > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.winner:hover .winners-img > img {
+    transform: scale(1.1);
+}
+
+.winner-info {
+    width: 100%;
+    padding: 20px;
+}
+
+.winner-title {
+    font-size: 20px;
+    line-height: 20px;
+    font-weight: 700;
+    font-family: "Rajdhani", sans-serif;
+    color: #252a34;
+}
+
+.winners-date {
+    margin-top: 7px;
+    font-size: 14px;
+    line-height: 14px;
+    font-weight: 400;
+    font-family: "Open sans", sans-serif;
+    color: #343434;
+}
+
+/* footer start */
+
+footer {
+    padding: 16px 55px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #346cd9;
+}
+
+.footer-logo {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 5%;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-family: "Rajdhani", sans-serif;
+}
+
+.footer-logo > span {
+    color: #ffffff;
+}
+
+.footer-nav > ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.footer-nav > ul a {
+    font-size: 14px;
+    line-height: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    text-transform: capitalize;
+    font-family: "Open Sans", sans-serif;
+    transition: all 0.3s ease;
+}
+
+.footer-nav > ul a:hover {
+    color: #ff2e63;
+}
